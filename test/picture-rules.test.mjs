@@ -25,7 +25,7 @@ const CLOSING =
 test("the constraints state each rule of the picture, word for word", () => {
   for (const rule of [
     "   - Every prompt describes one original landscape 16:9 picture.\n",
-    "   - Avoid named people, podcast guests, speakers and recognizable brands from the draft.\n",
+    "   - Avoid named people, and the podcast guests, speakers and recognizable brands that appear in the draft as its subjects (other companies among them). The `style` and `brandKeywords` given for the run may shape the look, but are never drawn in the picture as a logo or a name.\n",
     "   - Avoid text, letters, logos, interface screenshots, watermarks and split-panel layouts in the picture.\n",
     `   - End every prompt with this sentence, word for word, so that these rules go with it to the picture: "${CLOSING}" The 30-150 words do not count it.\n`,
   ]) {
