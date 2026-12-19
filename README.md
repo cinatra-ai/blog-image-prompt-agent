@@ -1,6 +1,6 @@
 # Blog Image Prompt Agent
 
-Generate ready-to-use image prompts for a finished blog draft. Give the agent your draft and it proposes where images belong — cover, inline, and social share — then writes a vivid, image-generator-ready description for each spot, paired with a rationale explaining the placement. The agent produces text descriptions only; it does not generate images.
+Generate ready-to-use image prompts for a finished blog draft. Give the agent your draft and it proposes where images belong — cover, inline, and social share — then writes a vivid, image-generator-ready description for each spot, paired with a rationale explaining the placement. The agent produces text descriptions only; it does not generate images. Every prompt describes one landscape 16:9 picture with no text, letters, logos, interface screenshots, watermarks or split-panel layouts, and no named people, podcast guests, speakers or recognizable brands from the draft, and ends with one sentence that states these rules.
 
 Install from the Cinatra marketplace. The only mandatory input is a blog draft object (`{ title, excerpt, content }`). Optional inputs: `count` (default 3, capped at 5), `placements` (default `["cover","inline","social"]`), `style` (a visual style hint applied to every prompt), and `brandKeywords` (keywords woven into at least half the prompts). No external credentials are needed; the agent uses the platform LLM bridge.
 
